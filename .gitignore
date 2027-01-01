@@ -1,0 +1,16 @@
+# Mac 系统文件
+.DS_Store
+# Windows 缩略图缓存
+Thumbs.db
+
+# Hexo 自动生成
+db.json
+*.log
+public/
+.deploy*/
+
+# 依赖包
+node_modules/
+
+# 多配置文件（如果你不用可以删掉这一行）
+_multiconfig.yml
